@@ -1,0 +1,21 @@
+[package]
+name = "matrix-server"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "matrix-server"
+path = "src/main.rs"
+
+[dependencies]
+matrix-core = { path = "../core" }
+tokio.workspace = true
+tonic.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+ratatui = "0.26"
+crossterm = "0.27"
+
